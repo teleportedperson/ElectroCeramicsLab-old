@@ -92,7 +92,7 @@ include("header.php");
 
 <div class="row">
 <div class="col-lg-4"><strong>Visting Assistant Professor</strong></div>
-<div class="col-lg-6">Department of Materials Science and Engineering, University of Maryland, College PArk, USA  </div>
+<div class="col-lg-6">Department of Materials Science and Engineering, University of Maryland, College Park, USA  </div>
 <div class="col-lg-2" align="left">Oct 2015 - June 2016</div>
 </div>
 
