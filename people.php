@@ -220,6 +220,22 @@ include("header.php");
 </div>
 </div>
 
+<div class="container">
+<div class="row" style="margin-top:-25px; background-color:#f6f6f6; padding-top:30px; width:100%">
+<div class="col-lg-3"><img src="img\team\Post doc image\aman 3.jpeg" width="100%"></div>
+<div class="col-lg-9"><h4><strong>Mohd Aman </strong><a href="https://www.linkedin.com/in/mohd2aman/" target="_blank">
+ Linkedin</a></h4>
+<strong>PhD</strong>:   Material Science and Engineering, Indian Institute of Technology Kanpur (2026)<br>
+<strong>Email:</strong> <a href="mailto:mohdaman20@iitk.ac.in">mohdaman20@iitk.ac.in</a><br>
+<strong>Research area</strong>: Supercapacitor and Water Splitting<br>
+<ul>
+<li>Fabrication of layered material for cathode.</li>
+<li>Device fabrication and characterization.</li>
+<li>Synthesis methods like sol-gel, hydro-thermal, solid-state reaction, etc.</li>
+</ul>
+</div>
+</div>
+
 
 <div class="container">
 <div class="row" style="margin-top:-25px; background-color:#f6f6f6; padding-top:30px; width:100%">
