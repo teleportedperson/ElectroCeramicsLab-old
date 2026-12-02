@@ -35,5 +35,22 @@
 <script src="js/google-code-prettify/prettify.js"></script>
 <script src="js/animate.js"></script>
 <script src="js/custom.js"></script>
+<?php
+$html = ob_get_clean();
+$html = preg_replace_callback(
+    '/\bsrc=(["\'])(img\/[^"\']+)\1/i',
+    function ($matches) {
+        $src = $matches[2];
+        if (strpos($src, '?v=') !== false) {
+            return $matches[0];
+        }
+        $file = __DIR__ . '/' . $src;
+        $version = is_file($file) ? filemtime($file) : 1;
+        return 'src=' . $matches[1] . $src . '?v=' . $version . $matches[1];
+    },
+    $html
+);
+echo $html;
+?>
 </body>
 </html>
