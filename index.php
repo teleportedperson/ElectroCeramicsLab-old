@@ -19,58 +19,22 @@ include("header.php");
 	<!-- Slider -->
         <div id="main-slider" class="main-slider flexslider">
             <ul class="slides">
-			
-			<li>
-                <img src="img/slides/flexslider/DSC_1030 - Copy.JPG" alt="" class="sliderheight" />
-               <!-- <div class="flex-caption">
-                    <h3>Clean & Fast</h3> 
-					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit donec mer lacinia.</p> 
-					<a href="#" class="btn btn-theme">Learn More</a>
-                </div>-->
-              </li>
-			<li>
-		      <img src="img/research-area/Graphical Abstract/nvp.jpg" class="sliderheight" alt="" />
-			  </li>
-                <li>
-			   <img src="img/slides/flexslider/slide01.jpg" class="sliderheight" alt="" />
-			   </li>
-               <li>
-				 <img src="img/research-area/Graphical Abstract/Suraj.jpg" class="sliderheight" alt="" />
-			   </li>
-			
-                <!--<div class="flex-caption">
-                    <h3>Fully Responsive</h3> 
-					<p>Sodales neque vitae justo sollicitudin aliquet sit amet diam curabitur sed fermentum.</p> 
-					<a href="#" class="btn btn-theme">Learn More</a>
-                </div>-->
-              
-			
-			<li>
-                <img src="img/slides/flexslider/Picture3_1.jpg" class="sliderheight" alt="" />
-                <!--<div class="flex-caption">
-                    <h3>Fully Responsive</h3> 
-					<p>Sodales neque vitae justo sollicitudin aliquet sit amet diam curabitur sed fermentum.</p> 
-					<a href="#" class="btn btn-theme">Learn More</a>
-                </div>-->
-              </li>
-			  <li>
-                <img src="img/research-area/Graphical Abstract/sunil sofc.jpg" class="sliderheight" alt="" />
-                </li>
-			  
-			   <!--<li>
-                <img src="img/slides/flexslider/4.jpg" class="sliderheight" alt="" />
-              </li>-->
-			  
-			   
-			   
-				<li>
-				 <img src="img/slides/flexslider/slide03.jpg" class="sliderheight" alt="" />
-			   </li>
-               
-                
-			   <li>
-				 <img src="img/slides/flexslider/teachers day.jpeg" class="sliderheight" alt="" />
-			   </li>    
+<?php
+$carouselDir = __DIR__ . '/img/carousel';
+$carouselImages = array();
+if (is_dir($carouselDir)) {
+    foreach (scandir($carouselDir) as $carouselFile) {
+        if (preg_match('/\.(jpe?g|png|gif|webp)$/i', $carouselFile)) {
+            $carouselImages[] = $carouselFile;
+        }
+    }
+    natcasesort($carouselImages);
+}
+foreach ($carouselImages as $carouselFile) {
+    $carouselSrc = 'img/carousel/' . $carouselFile;
+    echo '<li><img src="' . htmlspecialchars($carouselSrc, ENT_QUOTES) . '" class="sliderheight" alt="" /></li>' . "\n";
+}
+?>
           </ul>
         </div>
 	<!-- end slider -->
