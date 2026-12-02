@@ -12,7 +12,7 @@
 							 
                         </p>
 	<a href="https://info.flagcounter.com/dcVv"><img src="https://s01.flagcounter.com/count2/dcVv/bg_660000/txt_FFFFFF/border_660000/columns_6/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0/" alt="Flag Counter" border="0"></a>
-						<p style="margin:12px 0 0;">The website was updated in October 2026</p>
+						<p style="margin:12px 0 0;">Updated in 2026</p>
 					
 				</div>
 			</div>
