@@ -71,7 +71,14 @@ include("header.php");
 
 <ol><ol Reversed> 
 
+
 <!--2026 Header -->
+<p style="margin-left:-25px; color:white; margin-right:15px; margin-top:20px; background:#0099FF; padding-left:5px;"><strong>- 2027</strong>  </p>
+
+<li>Darshilkumar N. Chhatrodiya, Santanu De and Shobit Omar, &ldquo;Beyond bulk-gas equilibrium: Electrochemical probing of surface kinetics governing oxygen transport in dual-phase ceramic membranes&rdquo;, Electrochimica Acta 583 150413 (2027). <a href="https://doi.org/10.1016/j.electacta.2026.150413" target="_blank" rel="noopener">https://doi.org/10.1016/j.electacta.2026.150413</a></li>
+
+
+
 <p style="margin-left:-25px; color:white; margin-right:15px; margin-top:20px; background:#0099FF; padding-left:5px;"><strong>- 2026</strong>  </p>
 
 <li>Darshilkumar N. Chhatrodiya, Santanu De and Shobit Omar, &ldquo;Transmission-line impedance analysis of Gd<sub>0.1</sub>Ce<sub>0.9</sub>O<sub>2−δ</sub>/SrFe<sub>0.9</sub>Ti<sub>0.1</sub>O<sub>3−δ</sub> membranes for CO<sub>2</sub>-rich partial oxidation of methane: Defect-Chemistry-Driven decoupling of surface from bulk gas oxygen activity&rdquo;, Journal of Membrane Science 759 126102 (2026). <a href="https://doi.org/10.1016/j.memsci.2026.126102" target="_blank" rel="noopener">https://doi.org/10.1016/j.memsci.2026.126102</a></li>
