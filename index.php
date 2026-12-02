@@ -28,7 +28,14 @@ if (is_dir($carouselDir)) {
             $carouselImages[] = $carouselFile;
         }
     }
-    natcasesort($carouselImages);
+    usort($carouselImages, function ($a, $b) {
+        $na = preg_match('/^(\d+)/', $a, $ma) ? (int) $ma[1] : PHP_INT_MAX;
+        $nb = preg_match('/^(\d+)/', $b, $mb) ? (int) $mb[1] : PHP_INT_MAX;
+        if ($na !== $nb) {
+            return $na - $nb;
+        }
+        return strnatcasecmp($a, $b);
+    });
 }
 foreach ($carouselImages as $carouselFile) {
     $carouselSrc = 'img/carousel/' . $carouselFile;

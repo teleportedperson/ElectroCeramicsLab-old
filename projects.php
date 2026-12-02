@@ -64,7 +64,7 @@ tr:nth-child(even) {background-color: #f2f2f2;}
               </tr>
 
               <tr>
-                <td ><p>UPNADA</p></td>
+                <td ><p>UPNEDA</p></td>
                 <td><p>Centre Of Excellence On Innovative And Integrated Ecosystem For Green Hydrogen</p></td>
                 <td><p>July 2026-July 2031</p></td>
                 <td><p>PI</p></td>
