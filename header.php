@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Dr. Shobit Omar | Electroceramics Laboratory</title>
+<title>Shobit Omar | Electroceramics Laboratory</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="description" content="Bootstrap 3 template for corporate business" />
 
@@ -53,7 +53,7 @@
                         <span class="icon-bar"></span>
                     </button>
                     <a class="navbar-brand animated bounce" href="index.php" style="text-transform:capitalize; padding-left:20px; color: #660000; ">
-					<strong>Dr.  Shobit Omar</strong><br><span style="font-size:18px;"> Professor</span></a>
+					<strong>Shobit Omar</strong><br><span style="font-size:18px;"> Professor</span></a>
 					
                 </div>
                 <div class="navbar-collapse collapse ">

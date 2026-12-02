@@ -49,7 +49,7 @@ include("header.php");
 	
 
 					
-					<p style="margin-left:20px;"><strong>Dr. Shobit Omar</strong><br>
+					<p style="margin-left:20px;"><strong>Shobit Omar</strong><br>
 
 <em>Professor</em><br><br>
 

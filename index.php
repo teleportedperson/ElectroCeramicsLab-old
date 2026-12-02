@@ -97,7 +97,7 @@ include("header.php");
 					</tr>
 					<tr>
 					<td style="text-align:center;">
-					<h3 style="margin-top:-0px;"><strong style=" color:#660000">Dr. Shobit Omar</strong></h3>
+					<h3 style="margin-top:-0px;"><strong style=" color:#660000">Shobit Omar</strong></h3>
                     <p><span style="color: #006699"><strong>Professor</strong></span><br>
 MSE, IIT Kanpur<br>
 Kanpur, U.P., 208016<br>
@@ -167,10 +167,23 @@ Our research laboratory is located in Western Laboratory 109 (WL 209), IIT Kanpu
 						
 
 </div>
-                      <div class="col-sm-4 col-lg-4">
+                      <div class="col-sm-4 col-lg-4" id="home-news">
 						<h4 style="background:#660000; padding:10px 10px 10px 10px; color:#FFFFFF; border-radius: 2.5px;" align="center" class="eteach">News & Events</h4>
 
-<iframe src="news/news.html?v=20261012" width="100%" height="700px" frameborder="0" scrolling="no" allowfullscreen style="margin-top:5px;"></iframe>
+<iframe src="news/news.html?v=20261202full2" width="100%" height="660px" frameborder="0" scrolling="no" allowfullscreen style="display:block; margin-top:5px;"></iframe>
+<script>
+function sizeHomeNews() {
+	var mid = document.querySelector("#content .col-sm-5");
+	var col = document.getElementById("home-news");
+	if (!mid || !col) return;
+	var frame = col.querySelector("iframe");
+	var height = Math.round(mid.getBoundingClientRect().bottom - frame.getBoundingClientRect().top);
+	if (height > 200) frame.style.height = height + "px";
+}
+sizeHomeNews();
+window.addEventListener("load", sizeHomeNews);
+window.addEventListener("resize", sizeHomeNews);
+</script>
 						
 					</div>
 				

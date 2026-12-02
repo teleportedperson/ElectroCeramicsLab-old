@@ -70,6 +70,11 @@ if (typeof Object.create !== 'function') {
         prepareLayout: function() {
             var self = this;
 
+            var perPage = parseInt(self.$elem.attr("data-per-page"), 10);
+            if (perPage) {
+                self.options.newsPerPage = perPage;
+            }
+
             //checking mouse position
                 
             $(self.elem).find('.'+self.newsClassName).on('mouseenter', function(){
@@ -95,16 +100,7 @@ if (typeof Object.create !== 'function') {
                 self.options.newsPerPage = self.$elem.find(self.newsTagName).length;
             }
             
-            //get height of the very first self.options.newsPerPage news
-            var height = 0;
-
-            $.map(self.$elem.find(self.newsTagName), function( newsItem, index ) {
-                if ( index < self.options.newsPerPage ) {
-                    height = parseInt(height) + parseInt($(newsItem).height()) + 10;
-                }
-            });
-
-            $(self.elem).css({"overflow-y": "hidden", "height": height});
+            self.fitHeight();
 
             //recalculate news box height for responsive interfaces
             $( w ).resize(function() {
@@ -116,6 +112,29 @@ if (typeof Object.create !== 'function') {
                 }, 200 );
             });
 
+        },
+
+        fitHeight: function() {
+            var self = this;
+            var height = 0;
+            var shown = 0;
+
+            self.$elem.children(self.newsTagName).each(function () {
+                var $item = $(this);
+                if ($item.is(":visible") && shown < self.options.newsPerPage) {
+                    height += $item.outerHeight(true);
+                    shown++;
+                }
+            });
+
+            var fixed = parseInt(self.$elem.attr("data-fixed-height"), 10);
+            if (fixed > 0) {
+                height = fixed;
+            }
+
+            if (height > 0) {
+                self.$elem.css({ "overflow-y": "hidden", "height": height });
+            }
         },
 
         findPanelObject: function() { 
@@ -221,6 +240,7 @@ if (typeof Object.create !== 'function') {
 
             $(self.$elem).find(self.newsTagName +':nth-child(' + parseInt(self.options.newsPerPage + 1) + ')').slideUp(self.options.animationSpeed, function(){
                 self.animationStarted = false;
+                self.fitHeight();
                 self.onReset(self.isHovered);
             });
 
@@ -251,6 +271,7 @@ if (typeof Object.create !== 'function') {
 
             $(self.$elem).find(self.newsTagName +':nth-child(' + parseInt(self.options.newsPerPage + 1) + ')').slideDown(self.options.animationSpeed, function(){
                 self.animationStarted = false;
+                self.fitHeight();
                 self.onReset(self.isHovered);
             });
 

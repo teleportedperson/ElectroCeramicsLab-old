@@ -80,10 +80,10 @@ include("header.php");
 					<h4 class="facility-label">High-Energy Planetary Ball Mill</h4>
 					</div>
 
-					<div class="col-lg-3">
+					<!--<div class="col-lg-3">
 					<div class="facility-placeholder">Image coming soon</div>
 					<h4 class="facility-label">Rotary Ball Mill</h4>
-					</div>
+					</div> -->
 
 					<div class="col-lg-3">
 					<img src="img/facilites/hydraulic-press.jpg" width="100%" alt="Hydraulic Press">
@@ -180,7 +180,7 @@ include("header.php");
 
 					<div class="col-lg-3">
 					<img src="img/facilites/Solatron Impedance Analyser.jpg" width="100%" alt="Solartron 1280">
-					<h4 class="facility-label">Solartron 1280</h4>
+					<h4 class="facility-label">Solartron 1260</h4>
 					</div>
 
 					<div class="col-lg-3">
@@ -196,7 +196,7 @@ include("header.php");
 					<h4 class="facility-label">Keysight B2911A Source Meter</h4>
 					</div>
 
-					<div class="col-lg-3">
+					
 					<div class="col-lg-3">
 					<img src="img\facilites\Kiethley.jpeg" width="100%" alt="Keysight B2911A Source Meter">
 					<h4 class="facility-label">Keithley</h4>

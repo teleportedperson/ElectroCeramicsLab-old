@@ -94,6 +94,13 @@ include("header.php");
 <!-- Add new 2026 events below this heading. -->
 
 <div class="news-item">
+<img src="img/news/2026/icams.png" alt="International Conference on Applied Materials 2026, IIT Jodhpur">
+<p><strong>Bhumika Patankar</strong>, <strong>Tushar Deshmukh</strong>, and <strong>Raj Nandani</strong> presented, and <strong>Saurabh Sharma</strong> and <strong>Darshil Chhatrodiya</strong> delivered oral presentations at the International Conference on Applied Materials 2026, IIT Jodhpur. <strong>Shobit Omar</strong> delivered a talk at the conference.</p>
+</div>
+<br clear="all">
+<hr>
+
+<div class="news-item">
 <div class="news-photos">
 <img src="img/news/2026/Teacher's day.jpeg" alt="Teachers' Day 2026">
 <img src="img/news/2026/Teachers day.jpeg" alt="Teachers' Day 2026 celebration">
@@ -169,7 +176,7 @@ include("header.php");
 
 <div class="news-item">
 <img src="img/news/2026/Anupam raj defense.jpeg" alt="Dr. Anupam Raj defense">
-<p>5 February 2026: Congratulations to <strong>Dr. Anupam Raj</strong> for attending a conference and successfully defending his Ph.D. thesis.</p>
+<p>Congratulations to <strong>Dr. Anupam Raj</strong> for attending a conference and successfully defending his Ph.D. thesis (5 February 2026).</p>
 </div>
 <br clear="all">
 <hr>
@@ -219,26 +226,21 @@ include("header.php");
 <br clear="all">
 <hr>
 
-<div class="news-item">
-<img src="img/team/PhD image/WhatsApp Image 2025-08-07 at 23.54.16_7ec29712.jpg" alt="Suraj Kalia">
-<p><strong>Mr. Suraj Kalia</strong> has attended a conference.</p>
-</div>
-<br clear="all">
-<hr>
+
 
 <!--<div class="news-item">
 <img src="img/team/somar.jpg" alt="Prof. Shobit Omar">
 <p><strong>Prof. Shobit Omar</strong> visited IIT Jammu and IIT (BHU) Varanasi.</p>
 </div>
 <br clear="all">
-<hr>
+<hr> -->
 
 <div class="news-item">
-<img src="img/team/MTech Image/pritam2.jpeg" alt="Pritam Ghosh">
+<img src="img/news/2026/TCG.jpeg" alt="Pritam Ghosh">
 <p>Congratulations to <strong>Mr. Pritam Ghosh</strong> for completing his internship at TCG.</p>
 </div>
 <br clear="all">
-<hr>-->
+<hr>
 
 <div class="news-item">
 <img src="img/news/2026/Lab defense party of Mohan, Anupam Raj &amp; Aman.jpeg" alt="Lab defense celebration">
